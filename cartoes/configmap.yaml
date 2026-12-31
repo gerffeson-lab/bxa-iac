@@ -5,4 +5,4 @@ metadata:
   labels:
     app: cartoes
 data:
-  rendered-by: pipeline
+  rendered-by: pipeline-v2
